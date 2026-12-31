@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_activity_detail">DetailActivity</string>
+    <string name="title_activity_intent">IntentActivity</string>
+    <string name="title_activity_my_splash_screen">MySplashScreen</string>
+    <string name="title_activity_login">LoginActivity</string>
+</resources>
